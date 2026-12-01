@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru" class="space">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Космическая вечеринка · Артёму 5 лет">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Артёму 5 лет — Космическая вечеринка</title>
+<link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./styles.css">
+<script src="./invite.js" defer></script>
+</head>
+<body>
+<header id="top" class="hero"><nav class="navigation" aria-label="Навигация">
+<a class="brand" href="#top">Артём / 5</a><div class="nav-links"><a href="#gallery">Галерея</a><a href="#program">Программа</a><a href="#venue">Место</a><a class="nav-rsvp" href="#rsvp">Ответить</a></div>
+</nav><div class="launch-grid"><div class="hero-copy"><p class="eyebrow">Космическая вечеринка</p><h1>Артёму<br><span>5 лет!</span></h1><p class="hero-lead">День рождения на орбите. Собираем экипаж и летим за тортом!</p><time datetime="2027-04-17T13:00:00+03:00">17 апреля 2027</time><a class="primary" href="#rsvp">Подтвердить участие</a></div><figure class="rocket-stage"><img class="hero-image" src="./assets/hero.jpg" alt="Игрушечная ракета среди планет" decoding="async"><button class="launch" type="button" aria-pressed="false">Запустить ракету</button><span class="launch-status" role="status"></span></figure></div></header>
+<main><section class="invitation reveal" aria-labelledby="invitation-title"><h2 id="invitation-title">Экипаж, на старт!</h2><p>Юные космонавты и их взрослые, присоединяйтесь к экспедиции! Нас ждут звёздные испытания, забавные планеты и большой праздничный торт.</p></section>
+<section id="program" class="program reveal"><h2>Программа</h2><ol><li><time>13:00</time><div><h3>Сбор экипажа</h3><p>Наклейки, шлемы и знакомство</p></div></li><li><time>13:30</time><div><h3>Полёт к планетам</h3><p>Космический квест и игры</p></div></li><li><time>14:20</time><div><h3>Торт на орбите</h3><p>Свечи и загаданные желания</p></div></li><li><time>15:00</time><div><h3>Орбитальная дискотека</h3><p>Музыка, танцы и фото команды</p></div></li></ol></section>
+<section class="discover reveal" id="gallery" aria-labelledby="gallery-title"><div class="discover-head"><h2 id="gallery-title">Космос в картинках</h2><div class="countdown"><p>До встречи</p><div class="clock" role="timer" aria-label="Обратный отсчёт" data-date="2027-04-17T13:00:00+03:00"><div><strong data-clock="days">00</strong><span>дней</span></div><div><strong data-clock="hours">00</strong><span>часов</span></div><div><strong data-clock="minutes">00</strong><span>минут</span></div><div><strong data-clock="seconds">00</strong><span>секунд</span></div></div></div></div><div class="photo-grid"><button class="gallery-image" type="button" data-photo="detail" aria-label="Открыть фото 1"><img class="" src="./assets/detail.jpg" alt="Фиолетовая планета с кольцами" decoding="async"></button><button class="gallery-image" type="button" data-photo="portrait" aria-label="Открыть фото 2"><img class="" src="./assets/portrait.jpg" alt="Мультяшный космонавт со звёздными шариками" decoding="async"></button><button class="gallery-image" type="button" data-photo="venue" aria-label="Открыть фото 3"><img class="" src="./assets/venue.jpg" alt="Интерьер детской космической вечеринки" decoding="async"></button></div></section>
+<section id="venue" class="venue reveal"><div class="venue-copy"><p class="eyebrow">Место проведения</p><h2>Станция «Комета»</h2><p class="venue-address">Игровая станция · зал «Орбита»</p><p>У входа в зал ищите связку фиолетовых шаров. Там экипаж получит именные наклейки.</p><p class="venue-demo">Вымышленная площадка</p></div><img class="venue-image" src="./assets/venue.jpg" alt="Общий вид площадки" decoding="async"></section>
+<section id="rsvp" class="rsvp reveal"><div class="rsvp-copy"><h2>Запись в экипаж</h2><p>Сообщите, сможете ли прийти.</p><p id="demo-note">Демо-анкета. Ответы не отправляются и не сохраняются.</p></div><form id="guest-form" aria-describedby="demo-note">
+<label>Ваше имя<input name="guest" autocomplete="off" required minlength="2" maxlength="60" placeholder="Например, Анна"></label>
+<label>Вы придёте?<select name="attendance" required><option value="">Выберите ответ</option><option value="yes">Да, буду</option><option value="no">Не смогу</option></select></label>
+<label>Комментарий <span>(по желанию)</span><textarea name="note" rows="2" maxlength="300"></textarea></label>
+<button class="primary" type="submit" disabled>Отправить ответ</button><p class="form-status" role="status"></p></form></section></main>
+<footer><span>Артёму 5 лет</span><a href="#top">Наверх</a></footer>
+<dialog class="lightbox" aria-label="Просмотр фотографии"><button class="close-photo" type="button" aria-label="Закрыть фото">×</button><img alt=""></dialog>
+</body>
+</html>
